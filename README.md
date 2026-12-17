@@ -192,6 +192,14 @@ omarchy-theme-install https://github.com/techaeris/omarchy-theme-heiwa
 
 ---
 
+## Optional Companion Extras
+
+To keep this theme repository 100% code-free and compliant with Omarchy's community registry, optional scripts, hooks, and Lockscreen Explorer QML presets live in the companion repository: **[`techaeris/omarchy-theme-extras/heiwa`](https://github.com/techaeris/omarchy-theme-extras/tree/main/heiwa)**.
+
+There you'll find the optional **Lockscreen Explorer** designs (`HeiwaShoji.qml`, `HeiwaZen.qml`), multi-monitor wallpaper adaptation script (`adapt-wallpapers.sh`), GTK 3/4 sync & auto-cursor hooks, cursor build script, and manual setup instructions.
+
+---
+
 ## Artwork Attribution & Credits
 
 - **Source Photography (Unsplash):** All source photography featured across the 30 master HEIWA wallpapers is curated from **[Unsplash](https://unsplash.com/)** under the Unsplash License (photographers include Clay Banks, Deric Yu, Fabio Montello, Jaipreet Singh, Lin Mei, Lucas Calloch, Moiz K Malik, Shigeki Wakabayashi, Sorasak, and Tobias Reich). Every photograph was framed at `2880×1800` with 0% cropping.
