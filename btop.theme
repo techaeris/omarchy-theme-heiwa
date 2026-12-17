@@ -1,0 +1,96 @@
+# HEIWA (平和) — Japanese Serenity btop Theme
+# Kyoto Midnight Indigo, Shou Sugi Ban Cedar, Andon Lantern Amber & Hinoki Gold
+
+# Main background
+theme[main_bg]="#12131a"
+
+# Main text color
+theme[main_fg]="#ede8df"
+
+# Title color for boxes
+theme[title]="#fcfaf6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#e8924b"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2a2d3d"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#e8bd78"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6b6d7c"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#ddd6ca"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1c1b21"
+
+# Misc colors for processes box
+theme[proc_misc]="#a67c52"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#e8924b"
+theme[mem_box]="#d9a752"
+theme[net_box]="#637d68"
+theme[proc_box]="#5a7691"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2a2d3d"
+
+# Temperature graph color (Matcha Bamboo -> Lantern Amber -> Torii Vermilion)
+theme[temp_start]="#637d68"
+theme[temp_mid]="#e8924b"
+theme[temp_end]="#c84630"
+
+# CPU graph colors (Hinoki Gold -> Lantern Amber -> Torii Vermilion)
+theme[cpu_start]="#d9a752"
+theme[cpu_mid]="#e8924b"
+theme[cpu_end]="#e0533c"
+
+# Mem/Disk free meter
+theme[free_start]="#4a5d4e"
+theme[free_mid]="#637d68"
+theme[free_end]="#d9a752"
+
+# Mem/Disk cached meter
+theme[cached_start]="#34495e"
+theme[cached_mid]="#5a7691"
+theme[cached_end]="#d9a752"
+
+# Mem/Disk available meter
+theme[available_start]="#d9a752"
+theme[available_mid]="#e8924b"
+theme[available_end]="#c84630"
+
+# Mem/Disk used meter (Bamboo Green -> Hinoki Gold -> Lantern Amber)
+theme[used_start]="#637d68"
+theme[used_mid]="#d9a752"
+theme[used_end]="#e8924b"
+
+# Download graph colors (Hinoki Gold -> Lantern Amber -> Vermilion)
+theme[download_start]="#d9a752"
+theme[download_mid]="#e8924b"
+theme[download_end]="#c84630"
+
+# Upload graph colors (Slate Indigo -> Bamboo Matcha -> Bright Hinoki)
+theme[upload_start]="#4a637a"
+theme[upload_mid]="#637d68"
+theme[upload_end]="#e8bd78"
+
+# Process box color gradient
+theme[process_start]="#d9a752"
+theme[process_mid]="#e8924b"
+theme[process_end]="#c84630"
+
+# Graph gradient colors
+theme[gradient_color_0]="#12131a"
+theme[gradient_color_1]="#19181d"
+theme[gradient_color_2]="#2a2d3d"
+theme[gradient_color_3]="#6b6d7c"
+theme[gradient_color_4]="#8c6239"
+theme[gradient_color_5]="#d9a752"
+theme[gradient_color_6]="#e8924b"
+theme[gradient_color_7]="#fcfaf6"

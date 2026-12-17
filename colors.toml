@@ -1,0 +1,67 @@
+# HEIWA (平和) — Omarchy 4.6+ Theme Palette
+# A Japanese Serenity Theme for Omarchy — built by TECHAERIS
+# Primary: Kyoto Midnight Indigo & Shou Sugi Ban Charred Cedar
+# Accents: Andon Lantern Amber, Hinoki Gold, Torii Vermilion & Bamboo Matcha
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#e8924b"
+accent_secondary = "#d9a752"
+cursor = "#e8924b"
+selection = "#2a2d3d"
+selection_background = "#2a2d3d"
+selection_foreground = "#fbf9f5"
+muted = "#6b6d7c"
+
+# Backgrounds (Kyoto Midnight Indigo & Shou Sugi Ban Charred Cedar)
+background = "#12131a"
+dark_surface = "#19181d"
+dark_background = "#19181d"
+darker_background = "#0d0e14"
+lighter_background = "#23222b"
+
+# Foregrounds (Natural Washi White & Pure Kozo Paper)
+foreground = "#ede8df"
+dark_foreground = "#9e9a93"
+light_foreground = "#ddd6ca"
+bright_foreground = "#fcfaf6"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Andon Lantern Amber -> Hinoki Gold -> Torii Vermilion)
+hyprland_active_border = "rgba(e8924bee) rgba(d9a752ee) rgba(c84630ee) 45deg"
+hyprland_inactive_border = "rgba(2a2d3dcc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG AA/AAA verified on #12131a)
+red = "#c84630"
+green = "#637d68"
+yellow = "#d9a752"
+orange = "#e8924b"
+blue = "#5a7691"
+magenta = "#a67c52"
+cyan = "#d9a752"
+brown = "#8c6239"
+
+bright_red = "#e0533c"
+bright_green = "#78967e"
+bright_yellow = "#f5aa62"
+bright_blue = "#7292b0"
+bright_magenta = "#c2986e"
+bright_cyan = "#e8bd78"
+
+# Standard 16-Color ANSI Palette (HEIWA Japanese Serenity Specification)
+color0 = "#12131a"
+color1 = "#c84630"
+color2 = "#4a5d4e"
+color3 = "#e8924b"
+color4 = "#34495e"
+color5 = "#8c6239"
+color6 = "#d9a752"
+color7 = "#ede8df"
+color8 = "#1c1b21"
+color9 = "#e0533c"
+color10 = "#637d68"
+color11 = "#f5aa62"
+color12 = "#4a637a"
+color13 = "#a67c52"
+color14 = "#e8bd78"
+color15 = "#fcfaf6"

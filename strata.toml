@@ -1,0 +1,21 @@
+# HEIWA (平和) — Custom Strata File Manager Palette
+# Strata follows Omarchy Quattro live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "HEIWA" directly in Strata's Your Themes library.
+
+[[themes]]
+id = "heiwa"
+name = "HEIWA"
+background = "#12131a"
+surface = "#19181d"
+text = "#ede8df"
+accent = "#e8924b"
+danger = "#c84630"
+muted = "#1c1b21"
+highlight = "#2a2d3d"
+border = "#8c6239"
+dim_text = "#6b6d7c"
+syntax_keyword = "#e8924b"
+syntax_string = "#637d68"
+syntax_constant = "#d9a752"
+syntax_type = "#e8bd78"
+syntax_preprocessor = "#e0533c"

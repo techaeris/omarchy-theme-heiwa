@@ -1,0 +1,55 @@
+/* HEIWA (平和) — GTK 3 & GTK 4 Japanese Serenity Palette */
+@define-color background #12131a;
+@define-color surface #19181d;
+@define-color raised_surface #1c1b21;
+@define-color indigo_shadow #2a2d3d;
+@define-color foreground #ede8df;
+@define-color pure_washi #fcfaf6;
+@define-color muted_text #9e9a93;
+@define-color slate_shingle #6b6d7c;
+@define-color lantern_amber #e8924b;
+@define-color bright_amber #f5aa62;
+@define-color hinoki_gold #d9a752;
+@define-color bright_hinoki #e8bd78;
+@define-color cedar_bark #8c6239;
+@define-color bamboo_green #637d68;
+@define-color slate_indigo #4a637a;
+@define-color torii_vermilion #c84630;
+@define-color bright_vermilion #e0533c;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_border_color alpha(@hinoki_gold, 0.20);
+@define-color card_bg_color @raised_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @lantern_amber;
+@define-color accent_fg_color @background;
+@define-color accent_color @lantern_amber;
+@define-color destructive_bg_color @torii_vermilion;
+@define-color destructive_fg_color @pure_washi;
+@define-color success_bg_color @bamboo_green;
+@define-color success_fg_color @pure_washi;
+@define-color warning_bg_color @hinoki_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @torii_vermilion;
+@define-color error_fg_color @pure_washi;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @indigo_shadow;
+@define-color theme_selected_fg_color @pure_washi;
+@define-color insensitive_fg_color @slate_shingle;
+@define-color borders alpha(@hinoki_gold, 0.22);

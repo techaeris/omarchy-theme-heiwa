@@ -1,0 +1,126 @@
+# HEIWA (平和) — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Kyoto Midnight & Shou Sugi Ban surfaces, Natural Washi typography, Andon Lantern Amber
+# & Hinoki Gold accents, Indigo Shadow selections, and Torii Vermilion alerts.
+
+[bar]
+background       = "#12131a"
+background-alpha = 0.92
+text             = "#ede8df"
+active           = "#e8924b"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(e8924bee) rgba(d9a752ee) rgba(c84630ee) 45deg"
+active-border-foreground = "rgba(e8924bee) rgba(e8bd78ee) 45deg"
+
+[controls]
+normal-color        = "#ede8df"
+normal-fill-alpha   = 0.05
+normal-border       = "#8c6239"
+normal-border-width = 1
+normal-border-alpha = 0.34
+
+hover-cursor-color        = "#d9a752"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#d9a752"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.50
+
+focus-color        = "#e8924b"
+focus-fill-alpha   = 0.14
+focus-border       = "#e8924b"
+focus-border-width = 1
+focus-border-alpha = 0.58
+
+selected-color        = "#2a2d3d"
+selected-fill-alpha   = 0.56
+selected-border       = "#e8924b"
+selected-border-width = 1
+selected-border-alpha = 0.80
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.48
+
+[popups]
+background       = "#19181d"
+background-alpha = 0.96
+text             = "#ede8df"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#19181d"
+background-alpha = 0.97
+text             = "#ede8df"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#19181d"
+background-alpha = 0.96
+text             = "#ede8df"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#e8924b"
+
+[launcher]
+background                = "#12131a"
+background-alpha          = 0.95
+text                      = "#ede8df"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0d0e14"
+scrim-alpha               = 0.60
+selected-background       = "#2a2d3d"
+selected-background-alpha = 0.60
+selected-text             = "#e8bd78"
+selected-border           = "#e8924b"
+selected-border-alpha     = 0.80
+
+[menu]
+background                = "#12131a"
+background-alpha          = 0.96
+text                      = "#ede8df"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#0d0e14"
+scrim-alpha               = 0.60
+selected-background       = "#2a2d3d"
+selected-background-alpha = 0.60
+selected-text             = "#e8bd78"
+selected-border           = "#d9a752"
+selected-border-alpha     = 0.72
+
+[polkit]
+background       = "#19181d"
+background-alpha = 0.98
+text             = "#ede8df"
+text-error       = "#e0533c"
+border           = "hyprland.active-border"
+border-error     = "#c84630"
+border-alpha     = 1.0
+scrim            = "#0d0e14"
+scrim-alpha      = 0.64
+accent           = "#e8924b"
+
+[lock]
+background       = "#12131a"
+background-alpha = 0.85
+text             = "#ede8df"
+placeholder      = "#6b6d7c"
+text-error       = "#e0533c"
+border           = "rgba(e8924bee) rgba(d9a752ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#c84630"
+border-alpha     = 1.0
+selection        = "#e8924b"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#ede8df"
+selected-border         = "#e8924b"
+selected-border-alpha   = 1.0
+unselected-border       = "#8c6239"
+unselected-border-alpha = 0.35
